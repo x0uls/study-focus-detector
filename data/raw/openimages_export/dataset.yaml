@@ -1,0 +1,120 @@
+names:
+  0: Mobile phone
+  1: Book
+  2: Computer keyboard
+  3: Person
+  4: Table
+  5: Furniture
+  6: Fashion accessory
+  7: Girl
+  8: Human face
+  9: Laptop
+  10: Window
+  11: Box
+  12: Man
+  13: Clothing
+  14: Chair
+  15: Kitchen & dining room table
+  16: Human body
+  17: Human mouth
+  18: Human hair
+  19: Human head
+  20: Baked goods
+  21: Candle
+  22: Cake
+  23: Pillow
+  24: House
+  25: Bookcase
+  26: Loveseat
+  27: Studio couch
+  28: Sofa bed
+  29: Shelf
+  30: Dress
+  31: Woman
+  32: Toy
+  33: Wall clock
+  34: Christmas tree
+  35: Houseplant
+  36: Footwear
+  37: Tablet computer
+  38: Desk
+  39: Television
+  40: Human hand
+  41: Convenience store
+  42: Suit
+  43: Human arm
+  44: Stairs
+  45: Building
+  46: Hat
+  47: Boy
+  48: Glasses
+  49: Drink
+  50: Wine glass
+  51: Spoon
+  52: Fork
+  53: Cupboard
+  54: Camera
+  55: Human beard
+  56: Human nose
+  57: Bicycle
+  58: Bicycle wheel
+  59: Wheel
+  60: Cabinetry
+  61: Computer monitor
+  62: Mammal
+  63: Bottle
+  64: Poster
+  65: Flower
+  66: Coffee cup
+  67: Mug
+  68: Bed
+  69: Food
+  70: Tableware
+  71: Ipod
+  72: Animal
+  73: Picture frame
+  74: Pen
+  75: Ball
+  76: Human eye
+  77: Human ear
+  78: Butterfly
+  79: Vehicle
+  80: Land vehicle
+  81: Tin can
+  82: Luggage and bags
+  83: Dog
+  84: Goggles
+  85: Sunglasses
+  86: Car
+  87: Rose
+  88: Tree
+  89: Balloon
+  90: Motorcycle
+  91: Lamp
+  92: Tank
+  93: Carnivore
+  94: Penguin
+  95: Cat
+  96: Jeans
+  97: Office building
+  98: Couch
+  99: Coffee table
+  100: Bird
+  101: Juice
+  102: Cocktail
+  103: Stool
+  104: Train
+  105: Guitar
+  106: Human leg
+  107: Jacket
+  108: Wine
+  109: Beer
+  110: Coffee
+  111: Tie
+  112: Medical equipment
+  113: Muffin
+  114: Microphone
+  115: Watch
+  116: Lavender (Plant)
+path: C:\Users\kenny\Projects\study-focus-detector\data\raw\openimages_export
+val: .\images\val\

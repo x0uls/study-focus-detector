@@ -1,0 +1,8 @@
+path: C:\Users\kenny\Projects\study-focus-detector\data\processed\dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Mobile phone
+  1: Book
